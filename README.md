@@ -63,7 +63,10 @@ Claude Desktop (stdio) :
 
 ## Installation
 
-`go install github.com/oliviergg/ludlite@latest` (Go 1.26+), ou `./build.sh` (Docker, Go non requis) → `bin/ludlite`, binaire statique.
+Binaires (Linux, macOS, Windows ; amd64 et arm64) : page [Releases](https://github.com/Oliviergg/ludlite/releases).
+Une release est publiée par GitHub Actions à chaque tag `vX.Y.Z`.
+
+Ou `go install github.com/oliviergg/ludlite@latest` (Go 1.26+), ou `./build.sh` (Docker, Go non requis) → `bin/ludlite`, binaire statique.
 
 ## Licence
 

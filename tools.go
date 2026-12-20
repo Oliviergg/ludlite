@@ -16,7 +16,8 @@ type App struct {
 	baseURL string // public URL of the web UI, for links given to agents
 }
 
-const version = "0.1.0"
+// version is set at build time: -ldflags "-X main.version=1.2.3".
+var version = "dev"
 
 // RunTile binds the dashboard filters (defaults overridden by values) and runs the SQL.
 func (a *App) RunTile(ctx context.Context, d *Dashboard, sql string, values map[string]any, o QueryOpts) (*Result, error) {
