@@ -64,3 +64,7 @@ Claude Desktop (stdio) :
 ## Installation
 
 `go install github.com/oliviergg/ludlite@latest` (Go 1.26+), ou `./build.sh` (Docker, Go non requis) → `bin/ludlite`, binaire statique.
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
